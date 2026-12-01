@@ -133,7 +133,7 @@ In early 2009, Kunori Fumio packed the web edition into a zipped archive for dis
 
 ### Chapter 6: Gabriel Miller (2006.Mar.2-2006.May.1)
 
-- 01-03
+- [01-03](sao4-alicization/sao4-6-01.md)
 
 ### Chapter 7: Central Cathedral (2006.May.16-2007.Sep.12)
 
