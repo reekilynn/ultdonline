@@ -128,8 +128,8 @@ In early 2009, Kunori Fumio packed the web edition into a zipped archive for dis
 
 ### Chapter 5: Sword Academy (2006.Jan.20-2006.Feb.24)
 
-- 01-03
-- 04-05
+- [01-03](sao4-alicization/sao4-5-01.md)
+- [04-05](sao4-alicization/sao4-5-02.md)
 
 ### Chapter 6: Gabriel Miller (2006.Mar.2-2006.May.1)
 
