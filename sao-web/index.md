@@ -137,9 +137,8 @@ In early 2009, Kunori Fumio packed the web edition into a zipped archive for dis
 
 ### Chapter 7: Central Cathedral (2006.May.16-2007.Sep.12)
 
-<!--bunko chap6&7, txt 18-21-->
 - [01-02](sao4-alicization/sao4-7-01.md)
-- 03-04
+- [03-04](sao4-alicization/sao4-7-02.md)
 <!--bunko chap8, txt 22-25p1-->
 - 05-07
 <!--bunko chap9-10, txt 25p2-27p1-->
