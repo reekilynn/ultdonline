@@ -43,8 +43,6 @@ In early 2009, Kunori Fumio packed the web edition into a zipped archive for dis
 
 ## Sword Art Online X1: #16.5 (2003.May.12)
 
-- [Main Text](sao1-aincrad/sao1-x1.md)
-
 ## Sword Art Online 2: フェアリィ・ダンス (2003.Jun.??-2003.Nov.22)
 
 > 历经千辛万苦，桐人终于逃离了死亡游戏。然而，本应陪伴在他身旁的那个人，却不见了踪影。为了夺回被夺走的一切，少年再次奔赴虚拟世界的战场。
