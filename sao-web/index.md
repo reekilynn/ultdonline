@@ -142,8 +142,7 @@ In early 2009, Kunori Fumio packed the web edition into a zipped archive for dis
 - [10-11](sao4-alicization/sao4-7-05.md)
 - [12-14](sao4-alicization/sao4-7-06.md)
 - [15-17](sao4-alicization/sao4-7-07.md)
-<!--bunko chap13, txt 32p2-34-->
-- 18-20
+- [18-20](sao4-alicization/sao4-7-08.md)
 <!--bunko chap15p1, txt 35-->
 - Interlude II
 
