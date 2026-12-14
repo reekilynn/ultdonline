@@ -148,7 +148,49 @@ In early 2009, Kunori Fumio packed the web edition into a zipped archive for dis
 - Interlude II
 
 ### Chapter 8: War of Underworld (2007.Sep.15-2008.Jul.2)
+
+<!--bunko chap16-1,16-2,16-3, txt 36-->
+- 01-03
+<!--bunko chap17-1,17-2p1, txt 37-->
+- 04-05
+<!--bunko chap15-2,15-3,17-2p2, txt 38-->
+- 06-08
+<!--bunko chap17-3,17-4,17-5, txt 39-40p1-->
+- 09-11
+<!--bunko chap17-6,17-7,17-8, txt 40p2-->
+- 12-14
+<!--bunko chap18-1,18-2, txt 41-42p1-->
+- 15-16
+<!--bunko chap18-3,18-4, txt 42p2-44p1-->
+- 17-18
+<!--bunko chap19-1,19-2, txt 44p2-45p1-->
+- 19-20
+<!--bunko chap19-3,19-4,19-5,19-6, txt 45p2-46p1-->
+- 21-24
+<!--bunko chap19-7,20-1,20-2, txt 46p2-48p1-->
+- 25-27
+<!--bunko chap20-3,20-4,20-5, txt 48p2-49-->
+- 28-30
+<!--bunko chap21-1,21-2,21-3, txt 50-51p1-->
+- 31-33
+<!--bunko chap21-4,21-5,21-7,21-8, txt 51p2-53-->
+- 34-37
+<!--bunko chap22-1,22-2,22-3, txt 54-56p1-->
+- 38-40
+<!--bunko chap23-1,23-2,23-3, txt 56p2-->
+- 41-43
+
 ### Epilogue: ALICE (2008.Jul.5-2008.Jul.25)
+
+<!--bunko fin-1,fin-2,fin-3, txt 57p1-->
+- 01-03
+<!--bunko fin-4,fin-5,fin-6, txt 57p2-58p1-->
+- 04-06
+<!--bunko fin-7,fin-8, txt 58p2-->
+- 07-08
+<!--bunko fin-fin, txt 59-->
+- Prologue
+
 ### Reader Comments and Kunori Responses (2008.Sep.12)
 ## Sword Art Online X2: たったひとつの究極的なやりかた (2010.May.4)
 ## Sword Art Online: Face To Face Interview
