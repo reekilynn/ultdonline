@@ -180,7 +180,7 @@ In early 2009, Kunori Fumio packed the web edition into a zipped archive for dis
 <!--bunko chap23-1,23-2,23-3, txt 56p2-->
 - 41-43
 
-### Epilogue: ALICE (2008.Jul.5-2008.Jul.25)
+### Epilogue: A.L.I.C.E. (2008.Jul.5-2008.Jul.25)
 
 <!--bunko fin-1,fin-2,fin-3, txt 57p1-->
 - 01-03
