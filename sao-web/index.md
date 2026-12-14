@@ -159,12 +159,10 @@ In early 2009, Kunori Fumio packed the web edition into a zipped archive for dis
 - 09-11
 <!--bunko chap17-6,17-7,17-8, txt 40p2-->
 - 12-14
-<!--bunko chap18-1,18-2, txt 41-42p1-->
-- 15-16
-<!--bunko chap18-3,18-4, txt 42p2-44p1-->
-- 17-18
-<!--bunko chap19-1,19-2, txt 44p2-45p1-->
-- 19-20
+<!--bunko chap18-1,18-2,18-3, txt 41-43p1-->
+- 15-17
+<!--bunko chap18-4,19-1,19-2, txt 43p2-45p1-->
+- 18-20
 <!--bunko chap19-3,19-4,19-5,19-6, txt 45p2-46p1-->
 - 21-24
 <!--bunko chap19-7,20-1,20-2, txt 46p2-48p1-->
