@@ -143,8 +143,7 @@ In early 2009, Kunori Fumio packed the web edition into a zipped archive for dis
 - [12-14](sao4-alicization/sao4-7-06.md)
 - [15-17](sao4-alicization/sao4-7-07.md)
 - [18-20](sao4-alicization/sao4-7-08.md)
-<!--bunko chap15p1, txt 35-->
-- Interlude II
+- [Interlude II](sao4-alicization/sao4-7-09.md)
 
 ### Chapter 8: War of Underworld (2007.Sep.15-2008.Jul.2)
 
