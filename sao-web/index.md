@@ -154,10 +154,8 @@ In early 2009, Kunori Fumio packed the web edition into a zipped archive for dis
 - [12-14](sao4-alicization/sao4-8-05.md)
 - [15-16](sao4-alicization/sao4-8-06.md)
 - [17-18](sao4-alicization/sao4-8-07.md)
-<!--bunko chap19-1,19-2,txt 44p2-45p1-->
-- 19-20
-<!--bunko chap19-3,19-4,19-5, txt45p2-->
-- 21-23
+- [19-20](sao4-alicization/sao4-8-08.md)
+- [21-23](sao4-alicization/sao4-8-09.md)
 <!--bunko chap19-6,19-7, txt 45p2-46p1-->
 - 24-25
 <!--bunko chap20-1,20-2, txt 46p2-48p1-->
