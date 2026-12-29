@@ -161,10 +161,8 @@ In early 2009, Kunori Fumio packed the web edition into a zipped archive for dis
 - [28-30](sao4-alicization/sao4-8-12.md)
 - [31-33](sao4-alicization/sao4-8-13.md)
 - [34-36](sao4-alicization/sao4-8-14.md)
-<!--bunko chap22-1,22-2,22-3, txt 54-56p1-->
-- 37-39
-<!--bunko chap23-1,23-2,23-3, txt 56p2-->
-- 40-42
+- [37-38](sao4-alicization/sao4-8-15.md)
+- [39-41](sao4-alicization/sao4-8-16.md)
 
 ### Epilogue: A.L.I.C.E. (2008.Jul.5-2008.Jul.25)
 
