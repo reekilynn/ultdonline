@@ -169,8 +169,7 @@ In early 2009, Kunori Fumio packed the web edition into a zipped archive for dis
 - [01-03](sao4-alicization/sao4-9-01.md)
 - [04-06](sao4-alicization/sao4-9-02.md)
 - [07-08](sao4-alicization/sao4-9-03.md)
-<!--bunko fin-fin, txt 59-->
-- Prologue
+- [Prologue](sao4-alicization/sao4-9-04.md)
 
 ### Reader Comments and Kunori Responses (2008.Sep.12)
 ## Sword Art Online X2: たったひとつの究極的なやりかた (2010.May.4)
