@@ -172,7 +172,13 @@ In early 2009, Kunori Fumio packed the web edition into a zipped archive for dis
 - [Prologue](sao4-alicization/sao4-9-04.md)
 
 ### Reader Comments and Kunori Responses (2008.Sep.12)
+
+- [Main Text](sao4-alicization/sao4-res.md)
+
 ## Sword Art Online X2: たったひとつの究極的なやりかた (2010.May.4)
+
+- [Main Text](sao4-alicization/sao4-x2.md)
+
 ## Sword Art Online: Face To Face Interview
 
 In 2005, Kawahara held the third popularity poll for characters from the Sword Art Online series and invited fans to submit questions about the characters. The results were announced on December 24, 2005.
